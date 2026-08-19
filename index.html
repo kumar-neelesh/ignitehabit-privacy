@@ -50,6 +50,9 @@
     margin: 0;
     font-size: 0.96rem;
   }
+  p + p {
+    margin-top: 10px;
+  }
   ul {
     margin: 10px 0 0;
     padding-left: 20px;
@@ -70,61 +73,121 @@
 <body>
 <main>
   <h1>IgniteHabit Privacy Policy</h1>
-  <p class="updated">Last updated: July 2026</p>
+  <p class="updated">Last updated: August 2026</p>
 
   <section class="card">
     <h2>Your data stays on this device</h2>
-    <p>All data stays on your device. Nothing is collected, transmitted, or stored on any server. There is no account, no sign-in, and no cloud sync — habits, logs, and settings live only in this app's local storage on this phone. Deleting the app deletes the data with it (export a backup first from Settings &gt; Backup &amp; Restore if you want a copy).</p>
+    <p>All data stays on your device. Nothing is collected, transmitted, or stored on any server this app's developer controls. There is no account, no sign-in, and no cloud sync — habits, logs, journal entries, tasks, and settings live only in this app's local storage on your phone. Deleting the app deletes the data with it. You can export a manual backup anytime, and optionally turn on automatic local backups — see "Backup &amp; Restore" below for both.</p>
+  </section>
+
+  <section class="card">
+    <h2>Your phone's own backup system</h2>
+    <p><strong>On iPhone:</strong> if you have iCloud Backup (or an encrypted computer backup) turned on, Apple's own backup system includes this app's local data the same way it does for almost every app on your phone. That's controlled entirely by your own Apple account and device settings — not by this app or its developer — and is separate from "no cloud sync" above, which means this app never runs its own server and never syncs your data anywhere on its own.</p>
+    <p><strong>On Android:</strong> this app specifically excludes itself from Android's own device-backup system, so none of your habit data rides along in an Android device backup — the only copies of your data are ones you make yourself, via Backup &amp; Restore below.</p>
   </section>
 
   <section class="card" id="delete-your-data">
-    <h2>Delete your data (IgniteHabit)</h2>
+    <h2>Delete your data</h2>
     <p>Since all IgniteHabit data lives only on your own device, you can delete it yourself immediately, without waiting on a request:</p>
     <ul>
-      <li>In the app, go to <strong>Settings &gt; Backup &amp; Restore &gt; Erase all data</strong> — this permanently deletes every habit, log entry, and setting from your device right away.</li>
-      <li>Or simply uninstall the app. Since nothing is stored anywhere except your device, uninstalling removes all of it completely — nothing is retained by us anywhere, for any length of time.</li>
+      <li>In the app, go to <strong>Settings &gt; Backup &amp; Restore &gt; Erase all data</strong>. Pick which categories to erase, confirm twice, and everything in those categories — including any automatic backups and cached sunrise/sunset location — is deleted immediately from your device.</li>
+      <li>Or simply uninstall the app. Since nothing is stored anywhere except your device, uninstalling removes all of it completely — nothing is retained by us anywhere, for any length of time. (On iPhone, if you have iCloud Backup turned on, a copy may still exist in your own iCloud until it ages out of your backup history — that's your own Apple account, not something this app or its developer can access or control. See "Your phone's own backup system" above.)</li>
     </ul>
   </section>
 
   <section class="card">
-    <h2>Health Connect</h2>
-    <p>If you connect a habit to Android Health Connect, this app reads only the specific data type(s) you chose to connect, and only to fill in that habit's daily value automatically — it's used exclusively for that, never sent anywhere, and you can disconnect any type at any time from Settings &gt; Connected health data. The data types this app can read, if you choose to connect them:</p>
-    <ul>
-      <li>Steps</li>
-      <li>Distance</li>
-      <li>Active calories</li>
-      <li>Exercise sessions</li>
-      <li>Water intake</li>
-      <li>Sleep duration</li>
-      <li>Weight</li>
-      <li>Body fat %</li>
-      <li>Heart rate (resting)</li>
-    </ul>
+    <h2>Health Connect / Apple Health</h2>
+    <p>If you connect a habit to Android Health Connect or Apple Health, this app reads only the specific data type(s) you chose to connect, and only to fill in that habit's daily value automatically — it's used exclusively for that, never sent anywhere by this app. You can disconnect any type at any time from Settings &gt; Health. Like any other habit data, a Health-linked habit's logged values are included if you export or automatically back up your data — see "Backup &amp; Restore" below. Data types this app can read, if you choose to connect them, include steps, distance, active calories, exercise sessions, water intake, sleep duration, weight, body fat %, and resting heart rate (exact availability depends on your platform and OS version).</p>
+  </section>
+
+  <section class="card">
+    <h2>Calendar sync</h2>
+    <p>If you turn on Calendar sync (Timeline's calendar icon), this app reads your phone's own calendar — through the operating system's calendar directly, not Google Calendar or any other online calendar service — to show your existing events on the Timeline. If you choose to sync an event back, it writes only to that same on-device calendar. Off by default; nothing is read until you explicitly turn it on. Calendar events shown this way aren't saved into this app's own storage and are never included in a backup — they're only ever read live from your phone's own calendar.</p>
+  </section>
+
+  <section class="card">
+    <h2>Voice input</h2>
+    <p>Journal entries and Timeline voice commands (reschedule, set a duration) can be created by speaking instead of typing, using your phone's own dictation. <strong>On iPhone,</strong> this app specifically requires on-device recognition — your voice and the resulting text never leave the phone, and voice input simply won't work if your phone can't do that on-device. <strong>On Android,</strong> this app uses your phone's regular dictation, which is Android's own default behavior and, on some phones or languages, can use your phone's own cloud-based speech recognition — that's your device's operating system, not this app's own code, handling that. This app itself never records, stores, or sends your voice anywhere.</p>
+  </section>
+
+  <section class="card">
+    <h2>Sunrise/sunset location</h2>
+    <p>If you turn on sunrise/sunset times (Timeline), this app asks for your location once, to calculate them locally — it's never sent anywhere and never used for anything else, and there's no continuous location tracking. The coordinates are cached on this device so the feature doesn't need to ask again every time; turning the feature off keeps that cached location (so turning it back on won't need to ask again), but "Erase all data" above clears it completely.</p>
+  </section>
+
+  <section class="card">
+    <h2>App Lock</h2>
+    <p>The optional App Lock (Settings &gt; Security) uses your device's own Face ID, Touch ID, fingerprint, face unlock, or PIN unlock screen to require authentication before opening the app. This app never sees, stores, or has access to your biometric data — the authentication happens entirely within your phone's operating system, which only tells this app whether it succeeded or failed.</p>
+  </section>
+
+  <section class="card">
+    <h2>Camera and photos</h2>
+    <p>Attaching a photo to a task (Tasks) can use your phone's camera or photo library — the photo is copied into this app's own local storage and is never uploaded anywhere. Removing the attachment, or erasing Tasks data above, deletes the copy from this device too.</p>
+  </section>
+
+  <section class="card">
+    <h2>Backup &amp; Restore</h2>
+    <p>You can export a backup anytime from Settings &gt; Backup &amp; Restore — encrypted with a passphrase you set, or as plain readable text — and choose exactly where it's saved (your own Save dialog, or shared however you like). You can also turn on Automatic backup there, off by default: once on, this app periodically saves an unencrypted backup on its own without asking you each time, stored privately in this app's own folder on your device (not a location you browse directly), keeping the 3 most recent. A backup file, wherever it ends up, contains a full copy of your data at that moment — treat it the same way you'd treat any other copy of your personal information.</p>
+  </section>
+
+  <section class="card">
+    <h2>Local diagnostic log</h2>
+    <p>If something goes wrong, this app keeps a small, temporary, in-memory technical log — not your habit data, just things like "a reminder failed to schedule" — to help explain what happened if you choose to report a bug. It's never saved to disk and never sent anywhere on its own. It's only ever included if you personally choose to email a bug report from Settings &gt; Help &amp; Feedback, and even then you see exactly what's being sent before you send it.</p>
+  </section>
+
+  <section class="card">
+    <h2>Notifications</h2>
+    <p>Reminders and other notifications are scheduled entirely on your device. This app doesn't use any push-notification service, so nothing about when or whether you get a notification is ever sent to or through a server.</p>
   </section>
 
   <section class="card">
     <h2>No third-party tracking</h2>
-    <p>This app has no analytics SDK, no crash-reporting SDK, and no advertising SDK — we don't track you and we don't let anyone else track you through this app. Google Play Billing and the on-device AI feature may send their own minimal operational diagnostics to Google as part of how those SDKs normally function (e.g. confirming a purchase went through, or the AI model downloading) — this never includes your habits, logs, or any other personal data, which stay on this device as described above.</p>
+    <p>This app has no analytics SDK, no crash-reporting SDK, and no advertising SDK — we don't track you and we don't let anyone else track you through this app. On Android, Google Play Billing and the on-device AI feature may send their own minimal operational diagnostics to Google as part of how those SDKs normally function (e.g. confirming a purchase went through, or the AI model downloading). On iPhone, Apple's In-App Purchase system may do the same as part of how it normally functions. Either way, this never includes your habits, logs, or any other personal data, which stay on this device as described above.</p>
   </section>
 
   <section class="card">
     <h2>In-app purchase</h2>
-    <p>The one-time Premium unlock is processed entirely by Google Play Billing — this app never sees or stores your payment details. Play Billing tells the app only whether the purchase succeeded; that result (and the trial start date, set once on first launch) is kept on this device only, in the same Android Keystore-backed storage used for other device credentials — not sent anywhere by this app.</p>
+    <p>The one-time Premium unlock is processed entirely by Google Play Billing or Apple's In-App Purchase system — this app never sees or stores your payment details. It's told only whether the purchase succeeded; that result (and the trial start date, set once on first launch) is kept on your device only, in the same Keystore/Keychain-backed secure storage used for other device credentials — not sent anywhere by this app.</p>
   </section>
 
   <section class="card">
     <h2>On-device AI (where available)</h2>
-    <p>The optional AI insight text (Settings &gt; AI) runs entirely on the device's own on-device model when available. The stats it summarizes never leave the phone; if the model isn't available, the app falls back to a plain rule-based summary computed locally the same way.</p>
+    <p>The optional AI insight text (Settings &gt; On-Device AI) and the default "on-device" tier of AI Assistant chat both run entirely on your device's own on-device model when available. The stats or chat text involved never leave the phone; if the model isn't available, insight text falls back to a plain rule-based summary computed locally the same way.</p>
   </section>
 
   <section class="card">
-    <h2>About the app's network permission</h2>
-    <p>This app requests Android's network permission because the on-device AI model library (Google ML Kit) requires it to download its model files the first time a device uses on-device AI — the same as any app using this Google library. No habit, log, or personal data is ever sent over that connection; the permission exists for the AI model's own setup, not for this app to transmit your data anywhere.</p>
+    <h2>Advanced AI Chat (your own account)</h2>
+    <p>AI Assistant chat also offers an opt-in "Advanced" tier for Claude, ChatGPT, Gemini, Grok, or DeepSeek — active only once you connect your own account or API key for that provider. When you do, your chat messages (and that provider's replies) are sent to that provider's own servers, under your own account with them — not through any relationship this app's developer has with them. Your existing habit, log, and stats data is never included in what's sent — only the live chat conversation is. The key or credential you provide is stored only in your device's secure Keystore/Keychain storage; disconnecting a provider deletes it from the device.</p>
+  </section>
+
+  <section class="card">
+    <h2>About network access</h2>
+    <p>This app's own code makes an outbound network call for one specific, opt-in feature only: the Advanced tier of AI Assistant chat described above — and only once you've connected your own account for a provider and sent it a message. On Android, dictation (used for Journal and Timeline voice input, described above) can separately involve your phone's own cloud speech recognition on some devices — that's your phone's operating system, not this app's own code, making that call. Outside of that, this app's own code never makes a network call, and never sends your habit or log data anywhere. The libraries this app bundles for billing and on-device AI may have their own separate network access as part of how they function (see "No third-party tracking" above) — that's unrelated to what's described here.</p>
+  </section>
+
+  <section class="card">
+    <h2>Not medical or health advice</h2>
+    <p>This app is a personal habit-tracking and journaling tool only. It shows statistics, streaks, and optional AI-generated text based entirely on what you log yourself (and, if connected, data from Health Connect or Apple Health) — it does not diagnose, treat, monitor, or give advice about any medical, mental health, or physical condition, and nothing in this app should be read as medical, psychological, or health advice of any kind. Any AI-generated insight text is a generic, automated summary of your own logged numbers — not a professional opinion, not personalized guidance, and it can be wrong. This app is not a medical device, is not reviewed or endorsed by any medical professional or body, and is not a substitute for consulting a qualified doctor, therapist, or other professional. Always seek qualified professional advice for any medical, mental health, or health-related decision — never rely on this app, its stats, or its AI text for that purpose.</p>
+  </section>
+
+  <section class="card">
+    <h2>No warranty; use at your own risk</h2>
+    <p>This app is provided "as is" and "as available," without warranties of any kind, express or implied, including any warranty of accuracy, reliability, merchantability, or fitness for a particular purpose. To the fullest extent permitted by law, the developer is not liable for any loss of data, missed reminders, decisions made based on this app's stats or AI-generated text, or any other damages arising from using this app. Because everything is stored only on your device, export a backup from Settings &gt; Backup &amp; Restore (or turn on Automatic backup) regularly if your data matters to you — the developer cannot recover data that was never backed up.</p>
+  </section>
+
+  <section class="card">
+    <h2>Children's privacy</h2>
+    <p>This app is not directed at children and collects no data from anyone, of any age — everything stays on-device, as described above. If local law requires a parent or guardian's involvement for your age to use apps, please use this app only with their involvement.</p>
+  </section>
+
+  <section class="card">
+    <h2>Changes to this policy</h2>
+    <p>This policy may be updated as the app changes. The copy shown in the app always reflects what the version you have installed actually does; this hosted copy is updated to match whenever a new version ships.</p>
   </section>
 
   <section class="card">
     <h2>Questions</h2>
-    <p>Email <a href="mailto:hello.habitsapp@gmail.com">hello.habitsapp@gmail.com</a> anytime — see "Send feedback" in Settings &gt; About.</p>
+    <p>Email <a href="mailto:hello.ignitehabit@gmail.com">hello.ignitehabit@gmail.com</a> anytime — see "Help &amp; Feedback" in Settings.</p>
   </section>
 </main>
 <footer>
